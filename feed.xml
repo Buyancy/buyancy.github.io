@@ -1,2 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://buyancy.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://buyancy.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-06-11T11:53:11+00:00</updated><id>https://buyancy.github.io/feed.xml</id><title type="html">blank</title><subtitle>A personal website for a biophysics researcher. 
-</subtitle></feed>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sean P. Moore</title>
+    <description>A personal website for a biophysics researcher.</description>
+    <link>https://buyancy.github.io/</link>
+    <atom:link href="https://buyancy.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <pubDate>Mon, 21 Dec 2026 15:33:31 -0500</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:33:31 -0500</lastBuildDate>
+    <generator>Jekyll v4.4.1</generator>
+    
+  </channel>
+</rss>
