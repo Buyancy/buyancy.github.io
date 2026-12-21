@@ -663,6 +663,8 @@ ol.bibliography li p {
   width: 100%;
   padding-right: 0;
 }
+ol.bibliography a { overflow-wrap: anywhere; }
+@media screen and (max-width: 760px) { ol.bibliography { width: 90%; } }
 /*-- End of Bibliography section --*/
 
 /*-- Mermaid diagram styling --*/
