@@ -8,5 +8,15 @@
     </article>
     {% include print-footer.html %}
     {% include footer.html %}
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>
+      document.querySelectorAll('code.language-mermaid').forEach(function(el) {
+        var div = document.createElement('div');
+        div.className = 'mermaid';
+        div.textContent = el.textContent;
+        el.parentElement.replaceWith(div);
+      });
+      mermaid.initialize({startOnLoad:true});
+    </script>
   </body>
 </html>

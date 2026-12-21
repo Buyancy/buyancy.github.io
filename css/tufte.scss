@@ -13,9 +13,10 @@ nav_exclude: true
 
 // Imports to create final
 
-@import "../_sass/fonts";
-@import "../_sass/settings";
-@import "../_sass/syntax-highlighting";
+@use "sass:color";
+@use "../_sass/fonts";
+@use "../_sass/settings" as *;
+@use "../_sass/syntax-highlighting";
 
 // Global Resets
 //
@@ -196,7 +197,7 @@ table, table.booktabs { width: auto;  //making booktabs style tables the unstyle
 th, td{ font-size: 1.2rem;
         line-height: 1.71428571;  }
 
-.booktabs th.cmid, th { border-bottom: 1px solid lighten($border-color, 25%); }
+.booktabs th.cmid, th { border-bottom: 1px solid color.adjust($border-color, $lightness: 25%); }
 
 .booktabs th.nocmid { border-bottom: none; }
 
@@ -299,6 +300,8 @@ blockquote .sidenote, blockquote .marginnote { margin-right: -79% }
                    top: 0rem; } //removed superscripting for numerical reference in sidenote
 
 p, footer, div.table-wrapper,  .MJXc-display, .MathJax { width: 55%; }
+
+article hr { width: 55%; margin-left: 0; }
 
 div.table-wrapper, table { overflow-x: auto; } //changed all overflow values to 'auto' so scroll bars appear only as needed
 
@@ -644,3 +647,67 @@ hr.slender {
   content: "\eae4";
 }
 /*-- End of Icomoon icon font section --*/
+
+/*-- Bibliography section --*/
+ol.bibliography {
+  width: 55%;
+  -webkit-padding-start: 5%;
+  list-style-type: decimal;
+}
+ol.bibliography li {
+  width: 100%;
+  padding-right: 0;
+  margin-bottom: 1.4rem;
+}
+ol.bibliography li p {
+  width: 100%;
+  padding-right: 0;
+}
+/*-- End of Bibliography section --*/
+
+/*-- Mermaid diagram styling --*/
+.mermaid {
+  font-family: $body-font !important;
+  font-size: 1.1rem !important;
+}
+
+.mermaid .node rect,
+.mermaid .node circle,
+.mermaid .node ellipse,
+.mermaid .node polygon,
+.mermaid .node path {
+  stroke: $contrast-color !important;
+  fill: $bg-color !important;
+  stroke-width: 1px !important;
+}
+
+.mermaid .nodeLabel {
+  font-family: $body-font !important;
+  color: $text-color !important;
+  font-size: 1rem !important;
+}
+
+.mermaid .edgeLabel {
+  font-family: $sans-font !important;
+  font-size: 0.9rem !important;
+  background-color: $bg-color !important;
+  color: $text-color !important;
+}
+
+.mermaid .edgePath path {
+  stroke: #666 !important;
+  stroke-width: 1px !important;
+}
+
+.mermaid .cluster rect {
+  stroke: $border-color !important;
+  fill: transparent !important;
+  stroke-dasharray: 3 3 !important;
+}
+
+.mermaid .cluster-label {
+  font-family: $sans-font !important;
+  color: $text-color !important;
+  font-size: 0.9rem !important;
+}
+
